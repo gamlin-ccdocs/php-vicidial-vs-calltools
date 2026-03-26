@@ -1,0 +1,30 @@
+{
+    "name": "vicistack/vicidial-vs-calltools",
+    "description": "VICIdial vs CallTools: Detailed Comparison for Call Centers",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "calltools"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-vs-calltools/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialVsCalltools\\": "src/"
+        }
+    }
+}
